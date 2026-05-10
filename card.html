@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardify | Real-time Business Card Editor</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <!-- Custom Styles -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+
+  <!-- Background Orbs -->
+  <div class="orb w-[600px] h-[600px] blur-[120px] opacity-15 bg-primary top-[-200px] left-[-200px]"></div>
+  <div class="orb w-[600px] h-[600px] blur-[120px] opacity-15 bg-secondary bottom-[-200px] right-[-200px]"></div>
+
+  <!-- ===== TOP NAVBAR (DASHBOARD VARIANT) ===== -->
+  <header class="bg-white/70 dark:bg-inverse-surface/70 backdrop-blur-xl saturate(150%) border-b border-outline-variant/20 shadow-sm shadow-primary/5 docked full-width top-0 sticky z-50">
+    <nav class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto py-4">
+
+      <div class="flex items-center gap-stack-lg">
+        <a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity">Cardify</a>
+        <a href="index.html" class="hidden md:flex items-center gap-2 text-on-surface-variant font-medium hover:text-primary hover:scale-105 transition-all duration-300">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          <span class="font-label-sm text-label-sm">Back to Home</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-stack-md">
+        <button type="button" class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm text-label-sm font-bold shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 duration-150 transition-all">
+          My Cards
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-stack-lg">
+
+    <!-- Template Selection Section -->
+    <section id="templates" class="mb-section-gap">
+      <div class="text-center mb-stack-lg">
+        <h1 class="font-headline-lg text-headline-lg text-on-surface mb-2">Choose Your Design</h1>
+        <p class="text-on-surface-variant font-body-md">Pilih template yang sesuai dengan style Anda</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-stack-sm mb-stack-lg">
+        <button type="button" class="filter-btn bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-sm text-label-sm font-bold transition-all shadow-md shadow-primary/10" data-filter="all">All</button>
+        <button type="button" class="filter-btn bg-surface-container hover:bg-surface-container-high px-6 py-2 rounded-full font-label-sm text-label-sm font-medium transition-all text-on-surface" data-filter="minimal">Minimal</button>
+        <button type="button" class="filter-btn bg-surface-container hover:bg-surface-container-high px-6 py-2 rounded-full font-label-sm text-label-sm font-medium transition-all text-on-surface" data-filter="corporate">Corporate</button>
+        <button type="button" class="filter-btn bg-surface-container hover:bg-surface-container-high px-6 py-2 rounded-full font-label-sm text-label-sm font-medium transition-all text-on-surface" data-filter="creative">Creative</button>
+        <button type="button" class="filter-btn bg-surface-container hover:bg-surface-container-high px-6 py-2 rounded-full font-label-sm text-label-sm font-medium transition-all text-on-surface" data-filter="luxury">Luxury</button>
+      </div>
+
+      <!-- Template Grid -->
+      <div id="templateGrid" class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="template-card group bg-white/80 backdrop-blur-xl border border-outline-variant/30 rounded-xl overflow-hidden hover:translate-y-[-8px] hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300" data-category="minimal">
+          <div class="aspect-[1.6/1] bg-inverse-surface relative overflow-hidden">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxhJPb0LAEqDywqW0njuviQE9Cv2Lmkdk1pFccO3ztdLJHoK4IStvKFuCFb0LhqoBbSZesHi5QouuXb2muxhoSkhUiKZEABp6aruezu5vquSyfAxiwBsvwqdkrl6c5rAzQCCtsHzTJC3X0WQ0P9eHlCenVOJbn6kLivznO22vJixIaV_EWwWvk2Kgnmj4d_RXHT2Lfx1hq6lMb5M4PH4TLQEzTCTPE1-KRPBJQId5lnsmDrCf2a5J_Gu9u1J2dL-QaEgwhG5L8eKCh"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              loading="lazy"
+              alt="Black Minimal Template"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-label-sm text-label-sm font-bold text-on-surface mb-3">Dark Minimal</h3>
+            <button type="button" class="template-btn w-full bg-surface-container-low text-primary py-2 rounded-lg font-label-sm text-label-sm font-bold group-hover:bg-primary group-hover:text-on-primary transition-colors" data-theme="minimal">Use Template</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="template-card group bg-white/80 backdrop-blur-xl border border-outline-variant/30 rounded-xl overflow-hidden hover:translate-y-[-8px] hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300" data-category="creative">
+          <div class="aspect-[1.6/1] bg-primary-container relative overflow-hidden">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK8YyM5BbvGVe_w_dN-T3M5168bwaAYOwntaZ26DkzHS6wkROMFWAIqp8tjj0g7oJuEHAMFyt37Co4oYoQrzlBNbhfZ_ACpdVNi6Ch5W5DiPhx60pbOhyV_tE5fpcn2aDQR1JHsSo3xhmNjIyxs-v16AsrlRhbxmeTwe-9PENbNsSlARt1EOlEbWiBxHrNJPV9n-TAGoNb_UsXoN-KcslBSyC64kpgfT4sw8as7HFuQLmotp8_G6KqbHkVDaoQ5nO3A5DiMnwCBcwZ"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              loading="lazy"
+              alt="Modern Blue Template"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-label-sm text-label-sm font-bold text-on-surface mb-3">Electric Blue</h3>
+            <button type="button" class="template-btn w-full bg-surface-container-low text-primary py-2 rounded-lg font-label-sm text-label-sm font-bold group-hover:bg-primary group-hover:text-on-primary transition-colors" data-theme="modern">Use Template</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="template-card group bg-white/80 backdrop-blur-xl border border-outline-variant/30 rounded-xl overflow-hidden hover:translate-y-[-8px] hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300" data-category="luxury">
+          <div class="aspect-[1.6/1] bg-secondary-container relative overflow-hidden">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNtdOzMnM89rE00oiHxAJfqhBIy8R-3tdaVAlhHR7u6fB5jLvmws_JEuYVLsx9ZC-NckSsZuzCVzKq_gEUInUG-Sj7aZIScEtYJ_JLrYSEMSEf0-RPJ8vFeVsdHeDXzOvtENBOJRTgS0bne7EiTLMbPza1jJyIajK5v28rBXayotYhFYppAaNylrelZwldzBbigRXPz1T2qOX_rcatUA_2atg2HmiMO1VVitSQ8JOefOV_iYMedw4Fhb4GkanelaA6mbR_mBAgSwkE"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              loading="lazy"
+              alt="Luxury Gold Template"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-label-sm text-label-sm font-bold text-on-surface mb-3">Billionaire Elite</h3>
+            <button type="button" class="template-btn w-full bg-surface-container-low text-primary py-2 rounded-lg font-label-sm text-label-sm font-bold group-hover:bg-primary group-hover:text-on-primary transition-colors" data-theme="luxury">Use Template</button>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="template-card group bg-white/80 backdrop-blur-xl border border-outline-variant/30 rounded-xl overflow-hidden hover:translate-y-[-8px] hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300" data-category="creative">
+          <div class="aspect-[1.6/1] bg-tertiary-container relative overflow-hidden">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq6SuyDrKJR4RJoLGgQXzVUeUaLg4RtC7QuszZ8WbSdL72zRyT4ERPFICEbgnBwOTnDmjN9RcFeGd_AxLBwNu1A70f2rYYmr0VMHJiFX3flEFeMqttnVdpP4vmL_5t68i1NNFHNXa9eLdRdKVZKYRFWhF67rqNsnI616blN64TYHkmEK-zR6_zGHw8tx0D2_BFe1XsnOX7cZXbmUXhndmmRTY_iaXVOKFNW2oaeN5--rjY2WPOboqK-9Ax7Ssx7TDMqm3K4fwXZ2mQ"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              loading="lazy"
+              alt="Creative Gradient Template"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-label-sm text-label-sm font-bold text-on-surface mb-3">Vibrant Neon</h3>
+            <button type="button" class="template-btn w-full bg-surface-container-low text-primary py-2 rounded-lg font-label-sm text-label-sm font-bold group-hover:bg-primary group-hover:text-on-primary transition-colors" data-theme="creative">Use Template</button>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="template-card group bg-white/80 backdrop-blur-xl border border-outline-variant/30 rounded-xl overflow-hidden hover:translate-y-[-8px] hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300" data-category="corporate">
+          <div class="aspect-[1.6/1] bg-surface-container relative overflow-hidden border-b border-outline-variant/20">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsGIys07Z7r8jnOHvAi3HBwtFcl1NCGbT1NOioJ_apAobkDke9RQQ8dmlx_9KryjOEqItZcZjHNgPBgQSGdsef-sOJ3Jc0yRxrIZ6AMy3A4TTl7JAls5kMnJ_H0CKO-EQT2dF7m3jcI5VhKlORJR2Xe2SW8N10lz-TcBLAN7d92tbjJj0k0AeB8mTjd5KQJipxdOdVLtN96wgNBAsLdGspUzLDJMsdCDEQ02dA0zKgQ1vuQOgoGyVQRw6DjA_j_8Psku3c9b2S4sQw"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              loading="lazy"
+              alt="Clean White Template"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-label-sm text-label-sm font-bold text-on-surface mb-3">Clean Corporate</h3>
+            <button type="button" class="template-btn w-full bg-surface-container-low text-primary py-2 rounded-lg font-label-sm text-label-sm font-bold group-hover:bg-primary group-hover:text-on-primary transition-colors" data-theme="clean">Use Template</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Live Editor Section -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start mb-section-gap">
+      
+      <!-- Left: Editor Form -->
+      <div class="lg:col-span-5 bg-white/80 backdrop-blur-xl border border-outline-variant/30 rounded-2xl overflow-hidden shadow-xl ambient-glow">
+        
+        <div class="flex border-b border-outline-variant/20">
+          <button type="button" id="tabInfo" class="flex-1 py-4 font-label-sm text-label-sm font-bold text-primary border-b-2 border-primary transition-colors">Info</button>
+          <button type="button" id="tabStyle" class="flex-1 py-4 font-label-sm text-label-sm font-medium text-on-surface-variant hover:text-on-surface transition-colors">Style</button>
+        </div>
+
+        <div class="p-stack-lg space-y-stack-md">
+          <!-- INFO PANEL -->
+          <div id="panelInfo" class="space-y-stack-md">
+          <div>
+            <label for="fullName" class="block font-label-xs text-label-xs font-bold text-on-surface-variant uppercase tracking-wider mb-2">Full Name</label>
+            <input id="fullName" name="fullName" class="w-full rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 text-on-surface font-body-md px-4 py-3" type="text" value="Alexander Cardify" />
+          </div>
+
+          <div>
+            <label for="jobTitle" class="block font-label-xs text-label-xs font-bold text-on-surface-variant uppercase tracking-wider mb-2">Job Title</label>
+            <input id="jobTitle" name="jobTitle" class="w-full rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 text-on-surface font-body-md px-4 py-3" type="text" value="Senior Product Designer" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="email" class="block font-label-xs text-label-xs font-bold text-on-surface-variant uppercase tracking-wider mb-2">Email</label>
+              <input id="email" name="email" class="w-full rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 text-on-surface font-body-md px-4 py-3" type="email" value="alex@cardify.io" />
+            </div>
+            <div>
+              <label for="phone" class="block font-label-xs text-label-xs font-bold text-on-surface-variant uppercase tracking-wider mb-2">Phone</label>
+              <input id="phone" name="phone" class="w-full rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 text-on-surface font-body-md px-4 py-3" type="text" value="+1 234 567 890" />
+            </div>
+          </div>
+
+          <div>
+            <label for="website" class="block font-label-xs text-label-xs font-bold text-on-surface-variant uppercase tracking-wider mb-2">Website</label>
+            <input id="website" name="website" class="w-full rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 text-on-surface font-body-md px-4 py-3" type="text" value="www.cardify.io" />
+          </div>
+
+          </div>
+          <!-- STYLE PANEL -->
+          <div id="panelStyle" class="space-y-stack-md hidden">
+          <div>
+            <label class="block font-label-xs text-label-xs font-bold text-on-surface-variant uppercase tracking-wider mb-2">Logo</label>
+            <div id="logoUploadBtn" class="border-2 border-dashed border-outline-variant/50 rounded-xl p-8 flex flex-col items-center justify-center gap-2 cursor-pointer hover:bg-surface-container transition-colors">
+              <input type="file" id="logoInput" accept="image/*" class="hidden">
+              <span class="material-symbols-outlined text-primary text-[32px]" aria-hidden="true">upload_file</span>
+              <span class="font-label-sm text-label-sm text-on-surface-variant">Click to upload your logo</span>
+            </div>
+          </div>
+
+          <div>
+            <label class="block font-label-xs text-label-xs font-bold text-on-surface-variant uppercase tracking-wider mb-2">Brand Colors</label>
+            <div class="flex gap-3">
+              <button type="button" class="color-btn w-8 h-8 rounded-full bg-primary ring-2 ring-offset-2 ring-primary" data-color="primary"></button>
+              <button type="button" class="color-btn w-8 h-8 rounded-full bg-secondary" data-color="secondary"></button>
+              <button type="button" class="color-btn w-8 h-8 rounded-full bg-tertiary" data-color="tertiary"></button>
+              <button type="button" class="color-btn w-8 h-8 rounded-full bg-[#f59e0b]" data-color="#f59e0b"></button>
+              <button type="button" class="color-btn w-8 h-8 rounded-full bg-[#10b981]" data-color="#10b981"></button>
+              <label for="customColorInput" id="customColorLabel" class="w-8 h-8 rounded-full border-2 border-outline-variant border-dashed flex items-center justify-center cursor-pointer hover:bg-surface-container transition-colors relative overflow-hidden" title="Custom Color">
+                <span class="material-symbols-outlined text-[16px] text-on-surface-variant z-10 mix-blend-difference text-white" aria-hidden="true" id="customColorIcon">add</span>
+                <input type="color" id="customColorInput" class="absolute inset-0 opacity-0 w-[200%] h-[200%] cursor-pointer z-20 translate-x-[-25%] translate-y-[-25%]" />
+              </label>
+            </div>
+          </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right: Live Preview -->
+      <div class="lg:col-span-7 flex flex-col gap-stack-lg">
+        
+        <div class="flex justify-between items-center bg-surface-container-high/50 p-2 rounded-full w-fit mx-auto">
+          <button type="button" class="device-btn bg-white px-4 py-2 rounded-full shadow-sm flex items-center gap-2" data-device="desktop">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">desktop_windows</span>
+            <span class="font-label-sm text-label-sm font-bold">Desktop</span>
+          </button>
+          <button type="button" class="device-btn px-4 py-2 rounded-full flex items-center gap-2 text-on-surface-variant hover:text-on-surface" data-device="tablet">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tablet_mac</span>
+            <span class="font-label-sm text-label-sm">Tablet</span>
+          </button>
+          <button type="button" class="device-btn px-4 py-2 rounded-full flex items-center gap-2 text-on-surface-variant hover:text-on-surface" data-device="mobile">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">smartphone</span>
+            <span class="font-label-sm text-label-sm">Mobile</span>
+          </button>
+        </div>
+
+        <div id="cardContainer" class="perspective-card py-stack-lg flex flex-col items-center gap-stack-lg transition-all duration-500 w-full">
+          
+          <!-- Card Front -->
+          <div id="cardFront" class="card-inner w-full max-w-[500px] aspect-[1.6/1] bg-inverse-surface rounded-2xl overflow-hidden shadow-2xl relative p-8 text-white flex flex-col justify-between transition-all duration-500">
+            <div id="frontOrb" class="orb w-[600px] h-[600px] opacity-15 bg-primary/30 top-[-100px] right-[-100px] blur-[60px] transition-colors duration-500"></div>
+            
+            <div class="flex justify-between items-start">
+              <div class="w-12 h-12 bg-white/10 backdrop-blur-md rounded-lg flex items-center justify-center border border-white/20 overflow-hidden">
+                <span id="cardLogoIcon" class="material-symbols-outlined text-primary text-[28px] transition-colors" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">bolt</span>
+                <img id="cardLogoImg" class="hidden w-full h-full object-contain" src="">
+              </div>
+              <div class="text-right">
+                <h2 id="previewName" class="text-2xl font-bold tracking-tight transition-colors">Alexander Cardify</h2>
+                <p id="previewTitle" class="text-white/60 font-label-sm text-label-sm transition-colors">Senior Product Designer</p>
+              </div>
+            </div>
+
+            <div class="space-y-1">
+              <div class="flex items-center gap-3 text-white/80 font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">mail</span>
+                <span id="previewEmail">alex@cardify.io</span>
+              </div>
+              <div class="flex items-center gap-3 text-white/80 font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+                <span id="previewPhone">+1 234 567 890</span>
+              </div>
+              <div class="flex items-center gap-3 text-white/80 font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">language</span>
+                <span id="previewWebsite">www.cardify.io</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Back -->
+          <div id="cardBack" class="card-inner w-full max-w-[500px] aspect-[1.6/1] bg-gradient-to-br from-primary to-secondary rounded-2xl overflow-hidden shadow-2xl relative flex items-center justify-center transition-all duration-500">
+            <div class="absolute inset-0 opacity-20 transition-colors duration-500" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+            <div id="backOverlay" class="absolute inset-0 bg-transparent transition-colors duration-500 mix-blend-overlay"></div>
+            
+            <div class="flex flex-col items-center gap-4 z-10">
+              <div class="w-20 h-20 bg-white/20 backdrop-blur-xl rounded-2xl flex items-center justify-center border border-white/30 shadow-2xl overflow-hidden">
+                <span id="cardBackLogoIcon" class="material-symbols-outlined text-white text-[48px] transition-colors" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">bolt</span>
+                <img id="cardBackLogoImg" class="hidden w-full h-full object-contain" src="">
+              </div>
+              <span class="font-display-xl text-[32px] tracking-widest text-white uppercase opacity-80">CARDIFY</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Export Panel -->
+    <section class="bg-gradient-to-r from-inverse-surface to-[#1e1b4b] rounded-3xl p-stack-lg flex flex-col md:flex-row items-center justify-between gap-stack-lg shadow-2xl overflow-hidden relative">
+      <div class="orb w-[600px] h-[600px] opacity-15 bg-primary/20 top-[-200px] left-[-200px] blur-[80px]"></div>
+      
+      <div class="text-center md:text-left z-10">
+        <h2 class="font-headline-md text-headline-md text-white mb-2">Export Your Card</h2>
+        <p class="text-white/60">Ready to present? Download in multiple formats or share your profile.</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-4 z-10">
+        <button type="button" class="bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 px-6 py-3 rounded-xl flex items-center gap-3 transition-all">
+          <span class="material-symbols-outlined text-white text-[20px]" aria-hidden="true">image</span>
+          <span class="font-label-sm text-label-sm font-bold text-white" id="btnPng">Download PNG</span>
+        </button>
+        <button type="button" class="bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 px-6 py-3 rounded-xl flex items-center gap-3 transition-all">
+          <span class="material-symbols-outlined text-white text-[20px]" aria-hidden="true">picture_as_pdf</span>
+          <span class="font-label-sm text-label-sm font-bold text-white" id="btnPdf">Download PDF</span>
+        </button>
+        <button type="button" class="bg-primary text-on-primary px-8 py-3 rounded-xl flex items-center gap-3 font-bold shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">share</span>
+          <span class="font-label-sm text-label-sm" id="btnShare">Share Link</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-inverse-surface py-stack-lg mt-section-gap">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+      
+      <div class="flex flex-col gap-4">
+        <span class="font-headline-md text-headline-md font-bold text-primary-fixed">Cardify</span>
+        <p class="text-outline-variant font-body-md">© 2024 Cardify SaaS. Crafting professional identities.</p>
+      </div>
+
+      <nav class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4" aria-label="Footer navigation">
+        <a href="#" class="text-outline-variant hover:text-white transition-colors duration-200">Terms of Service</a>
+        <a href="#" class="text-outline-variant hover:text-white transition-colors duration-200">Privacy Policy</a>
+        <a href="#" class="text-outline-variant hover:text-white transition-colors duration-200">Help Center</a>
+        <a href="#" class="text-outline-variant hover:text-white transition-colors duration-200">API Reference</a>
+      </nav>
+
+    </div>
+  </footer>
+
+  <!-- ===== MOBILE BOTTOM NAV ===== -->
+  <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 md:hidden bg-surface-container-highest/80 backdrop-blur-32 saturate(150%) border-t border-outline-variant/30 shadow-[0_-8px_40px_rgba(0,0,0,0.08)] rounded-t-xl" aria-label="Mobile navigation">
+    <a href="#" class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-colors px-4 py-1">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true" data-icon="filter_list">filter_list</span>
+      <span class="font-label-sm text-label-sm">Minimal</span>
+    </a>
+    <a href="#" class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-colors px-4 py-1">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true" data-icon="business_center">business_center</span>
+      <span class="font-label-sm text-label-sm">Corporate</span>
+    </a>
+    <a href="#" class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-colors px-4 py-1">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true" data-icon="palette">palette</span>
+      <span class="font-label-sm text-label-sm">Creative</span>
+    </a>
+    <a href="#" class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-6 py-1">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true" data-icon="auto_awesome">auto_awesome</span>
+      <span class="font-label-sm text-label-sm">Modern</span>
+    </a>
+  </nav>
+
+  <!-- Export Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  
+  <!-- Editor Script -->
+  <script src="js/card-editor.js"></script>
+</body>
+
+</html>

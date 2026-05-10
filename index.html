@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Cardify - Create premium professional business cards in minutes with smart templates, live preview, and HD export." />
+  <title>Cardify - Premium Business Card Design</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <!-- Custom Styles -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body class="bg-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+  <!-- Background Orbs -->
+  <div class="orb w-[500px] h-[500px] bg-primary top-[-200px] left-[-100px] blur-[80px] opacity-40"></div>
+  <div class="orb w-[400px] h-[400px] bg-secondary bottom-[20%] right-[-100px] blur-[80px] opacity-40"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav
+    class="fixed top-0 w-full z-[100] bg-white/70 backdrop-blur-xl border-b border-outline-variant/20 shadow-sm shadow-primary/5">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-4 flex justify-between items-center">
+
+      <!-- Brand -->
+      <div class="flex items-center gap-2">
+        <div
+          class="w-8 h-8 rounded-lg bg-gradient-to-tr from-primary to-secondary flex items-center justify-center text-white font-bold">
+          C</div>
+        <span class="font-headline-md text-headline-md font-bold text-primary">Cardify</span>
+      </div>
+
+
+      <!-- CTA -->
+      <a href="card.html"
+        class="gradient-bg text-on-primary px-6 py-2.5 rounded-full font-label-sm text-label-sm font-bold shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all duration-300 inline-block text-center">
+        Get Started
+      </a>
+
+    </div>
+  </nav>
+
+  <!-- ===== MAIN ===== -->
+  <main class="relative">
+
+    <!-- Hero Section -->
+    <section class="pt-40 pb-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+
+        <!-- Left: Content -->
+        <div class="space-y-stack-lg">
+          <div
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-fixed/30 border border-primary/10">
+            <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">auto_awesome</span>
+            <span class="text-label-sm font-label-sm text-on-primary-fixed-variant">Simple. Fast. Professional.</span>
+          </div>
+
+          <h1 class="font-display-xl text-display-xl tracking-tight text-on-surface">
+            Create Professional <br />
+            <span class="gradient-text">Business Cards</span> <br />
+            in Minutes
+          </h1>
+
+          <p class="font-body-lg text-body-lg text-on-surface-variant max-w-[540px]">
+            Buat kartu nama modern dengan template premium dan desain yang dapat disesuaikan. Elevate your professional
+            identity with a single click.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-4">
+            <a href="card.html"
+              class="gradient-bg text-on-primary px-8 py-4 rounded-xl font-label-sm text-label-sm font-bold shadow-xl shadow-primary/30 hover:scale-105 active:scale-95 transition-all inline-block text-center">
+              Start Designing
+            </a>
+            <a href="card.html#templates"
+              class="bg-white border border-outline-variant px-8 py-4 rounded-xl font-label-sm text-label-sm font-bold text-on-surface-variant hover:bg-surface-container transition-all inline-block text-center">
+              View Templates
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Card Mockup -->
+        <div class="relative flex justify-center lg:justify-end">
+          <div class="relative w-full max-w-[500px] h-[300px] md:h-[400px]">
+
+            <!-- Main Card -->
+            <div
+              class="absolute inset-0 card-perspective bg-inverse-surface rounded-2xl shadow-2xl p-8 border border-white/10 flex flex-col justify-between overflow-hidden">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-primary/20 blur-3xl"></div>
+
+              <div class="flex justify-between items-start">
+                <div>
+                  <div class="w-12 h-12 bg-gradient-to-br from-primary-fixed to-secondary rounded-lg mb-4"></div>
+                  <h3 class="text-white font-bold text-xl">Jonathan Doe</h3>
+                  <p class="text-primary-fixed-dim text-sm">Creative Director</p>
+                </div>
+                <div class="p-2 bg-white/5 rounded-lg border border-white/10">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8Mh_17pkvIMTlBT0dnZFHQ3k2OnwWYnDgmUq06-GAbj-v3IafzOvxwNSrUYzwOukQcnbt74ZsN3KnNKgQ8MJ3-YYbOHQ7pwVNxmO9L_cFRsEkgoVCby0uWSn72EtbbvCI6i5D9nRopbcfCOdJwvP2oU_53HwkwfEF98TqTO3g8qUhX07aQyr40b34TGcpBdvniqw6O7ucSPhzgxpJq8NHtxX0PqLvJvzx2z5Yh4wQwdOqD5y06s2JYQFvMoQfNc_oNNIY9Nx0G_kr"
+                    alt="QR Code" class="w-12 h-12 invert opacity-80" loading="lazy" />
+                </div>
+              </div>
+
+              <div class="space-y-2">
+                <div class="flex items-center gap-2 text-white/60 text-xs">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">mail</span>
+                  hello@cardify.io
+                </div>
+                <div class="flex items-center gap-2 text-white/60 text-xs">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">call</span>
+                  +1 (555) 000-1234
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Status Badge -->
+            <div
+              class="absolute top-[-20px] right-[-20px] w-48 h-32 bg-white/80 backdrop-blur-md rounded-xl shadow-xl border border-white/20 p-4 hidden md:block">
+              <div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mb-2">
+                <span class="material-symbols-outlined text-green-600 text-[16px]"
+                  aria-hidden="true">check_circle</span>
+              </div>
+              <p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest">Status</p>
+              <p class="text-xs font-bold text-on-surface">Design Ready</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+      <div class="text-center mb-stack-lg">
+        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Everything You Need</h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">Fitur lengkap untuk membuat kartu nama terbaik.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+
+        <div
+          class="glass-card bg-white/70 p-stack-lg rounded-[24px] hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 group">
+          <div
+            class="w-14 h-14 rounded-2xl bg-primary-fixed/50 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-primary text-[32px]" aria-hidden="true">palette</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-4">Smart Templates</h3>
+          <p class="text-on-surface-variant font-body-md text-body-md">AI-powered layout adjustment that ensures your
+            contact details fit perfectly every time.</p>
+        </div>
+
+        <div
+          class="glass-card bg-white/70 p-stack-lg rounded-[24px] hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 group">
+          <div
+            class="w-14 h-14 rounded-2xl bg-secondary-fixed/50 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-secondary text-[32px]" aria-hidden="true">visibility</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-4">Live Preview</h3>
+          <p class="text-on-surface-variant font-body-md text-body-md">See your changes in real-time with our
+            high-fidelity 3D rendering engine.</p>
+        </div>
+
+        <div
+          class="glass-card bg-white/70 p-stack-lg rounded-[24px] hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 group">
+          <div
+            class="w-14 h-14 rounded-2xl bg-tertiary-fixed/50 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-tertiary text-[32px]" aria-hidden="true">file_download</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-4">Export HD</h3>
+          <p class="text-on-surface-variant font-body-md text-body-md">High-resolution print-ready files (PDF, PNG, SVG)
+            at 300 DPI for professional results.</p>
+        </div>
+
+        <div
+          class="glass-card bg-white/70 p-stack-lg rounded-[24px] hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 group">
+          <div
+            class="w-14 h-14 rounded-2xl bg-error-container/30 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-error text-[32px]" aria-hidden="true">qr_code_2</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-4">QR Integration</h3>
+          <p class="text-on-surface-variant font-body-md text-body-md">Automatically generate dynamic QR codes that link
+            directly to your digital portfolio.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-section-gap px-margin-mobile">
+      <div class="max-w-container-max mx-auto rounded-[40px] overflow-hidden relative">
+        <div class="absolute inset-0 bg-gradient-to-br from-inverse-surface to-secondary/80"></div>
+        <div class="absolute inset-0 opacity-20"
+          style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;">
+        </div>
+
+        <div class="relative z-10 px-gutter py-24 text-center">
+          <h2 class="font-headline-lg text-headline-lg text-white mb-6">Ready to create your perfect business card?</h2>
+          <p class="font-body-lg text-body-lg text-white/70 max-w-[600px] mx-auto mb-10">
+            Join over 10,000 professionals who trust Cardify for their brand identity. Start your journey today.
+          </p>
+          <a href="card.html"
+            class="bg-white text-primary px-10 py-5 rounded-full font-label-sm text-label-sm font-extrabold shadow-2xl hover:scale-110 transition-all duration-300 inline-block text-center">
+            Get Started Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-inverse-surface dark:bg-surface-container-lowest">
+    <div
+      class="max-w-container-max mx-auto px-margin-mobile grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center py-stack-lg">
+
+      <div class="space-y-4">
+        <div class="font-headline-md text-headline-md font-bold text-primary-fixed">Cardify</div>
+        <p class="text-outline-variant font-body-md text-body-md">© 2024 Cardify SaaS. Crafting professional identities.
+        </p>
+      </div>
+
+      <nav class="flex flex-wrap gap-x-8 gap-y-4 justify-start md:justify-end" aria-label="Footer navigation">
+        <a href="#"
+          class="text-outline-variant font-body-md text-body-md hover:text-white transition-colors duration-200">Terms
+          of Service</a>
+        <a href="#"
+          class="text-outline-variant font-body-md text-body-md hover:text-white transition-colors duration-200">Privacy
+          Policy</a>
+        <a href="#"
+          class="text-outline-variant font-body-md text-body-md hover:text-white transition-colors duration-200">Help
+          Center</a>
+        <a href="#"
+          class="text-outline-variant font-body-md text-body-md hover:text-white transition-colors duration-200">API
+          Reference</a>
+      </nav>
+
+    </div>
+  </footer>
+
+  <!-- ===== MOBILE BOTTOM NAV ===== -->
+  <nav
+    class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 md:hidden bg-surface-container-highest/80 backdrop-blur-xl border-t border-outline-variant/30 rounded-t-xl shadow-[0_-8px_40px_rgba(0,0,0,0.08)]"
+    aria-label="Mobile navigation">
+    <a href="#"
+      class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-6 py-1 active:scale-95 duration-200 transition-colors">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">filter_list</span>
+      <span class="font-label-sm text-label-sm">Minimal</span>
+    </a>
+    <a href="#"
+      class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-colors active:scale-95 duration-200">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">business_center</span>
+      <span class="font-label-sm text-label-sm">Corporate</span>
+    </a>
+    <a href="#"
+      class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-colors active:scale-95 duration-200">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">palette</span>
+      <span class="font-label-sm text-label-sm">Creative</span>
+    </a>
+    <a href="#"
+      class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-colors active:scale-95 duration-200">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+      <span class="font-label-sm text-label-sm">Modern</span>
+    </a>
+  </nav>
+
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+/* Base Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #faf8ff;
+    color: #131b2e;
+    overflow-x: hidden;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Glassmorphism */
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.glass-dark {
+    background: rgba(40, 48, 68, 0.7);
+    backdrop-filter: blur(32px);
+    -webkit-backdrop-filter: blur(32px);
+}
+
+.glass-card {
+    backdrop-filter: blur(20px);
+    border: 1px solid #E2E8F0;
+}
+
+/* Gradients and Effects */
+.glow-cyan {
+    filter: drop-shadow(0 0 20px rgba(0, 88, 190, 0.3));
+}
+
+.ambient-glow {
+    box-shadow: 0 10px 40px -10px rgba(0, 88, 190, 0.2);
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #0058be 0%, #6b38d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #0058be 0%, #6b38d4 100%);
+}
+
+/* Decorative Orbs */
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+/* 3D Perspective Effects */
+.card-perspective {
+    transform: perspective(1000px) rotateY(-15deg) rotateX(10deg);
+}
+
+.perspective-card {
+    perspective: 1000px;
+}
+
+.card-inner {
+    transform: rotateY(15deg) rotateX(5deg);
+    transition: transform 0.5s ease;
+}
+
+.card-inner:hover {
+    transform: rotateY(0deg) rotateX(0deg);
+}
